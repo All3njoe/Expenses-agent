@@ -76,7 +76,16 @@ Optionally, you can integrate an **LLM (like LLaMA or OpenAI)** for natural summ
 
 git clone https://github.com/yourusername/expense-assistant.git
 cd expense-assistant
+
+2️⃣ Create a virtual environment
 python -m venv venv
-.\venv\Scripts\activate
+
+3️⃣ Install dependencies
 pip install -r requirements.txt
 
+4️⃣ Run the Flask app
+python app.py
+
+5️⃣ Open in browser
+
+Visit 👉 http://localhost:8501
