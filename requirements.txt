@@ -1,0 +1,9 @@
+streamlit==1.51.0
+langchain==1.0.4
+sentence-transformers==2.2.2
+chromadb==0.3.26
+tqdm
+pandas
+llama-cpp-python
+openai
+python-dotenv
